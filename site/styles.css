@@ -116,6 +116,31 @@ a {
   color: var(--muted);
 }
 
+.xlink {
+  align-self: center;
+  margin-left: auto;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--accent-soft);
+  font-family: var(--heading);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.xlink:hover,
+.xlink:focus-visible {
+  background: var(--surface-2);
+  border-color: var(--accent);
+  color: var(--text);
+  outline: none;
+}
+
 .site-footer {
   padding: 16px 24px 24px;
   border-top: 1px solid var(--line);
