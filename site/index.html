@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prospero's Dream Station Map</title>
+    <meta name="description" content="An interactive map of the Prospero's Dream space station for Mothership players." />
+    <link rel="preload" href="fonts/d-din-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/d-din-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/d-din-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#">
+        <span class="brand-kicker">Station directory</span>
+        <span class="brand-name">Prospero's Dream</span>
+      </a>
+      <p class="tagline" id="tagline"></p>
+      <a class="xlink" href="https://darth-carbonite.github.io/mothership-datapad/">Crew Datapad <span aria-hidden="true">&rarr;</span></a>
+    </header>
+
+    <main class="layout">
+      <section class="map-wrap" aria-label="Station map">
+        <div class="map-stage">
+          <canvas id="starfield" aria-hidden="true"></canvas>
+          <svg id="map" viewBox="0 0 1000 1000" role="group" aria-label="Map of Prospero's Dream"></svg>
+        </div>
+        <nav class="legend" aria-label="All locations">
+          <h2 class="legend-title">Locations</h2>
+          <ol id="legend-list"></ol>
+        </nav>
+      </section>
+
+      <aside class="panel" id="panel" aria-live="polite" tabindex="-1"></aside>
+    </main>
+
+    <footer class="site-footer">
+      Unofficial fan project for players. Mothership® and <em>A Pound of Flesh</em> are © Tuesday Knight Games. This
+      site is not affiliated with Tuesday Knight Games.
+    </footer>
+
+    <script src="starfield.js"></script>
+    <script src="scene.js"></script>
+    <script src="ships.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
